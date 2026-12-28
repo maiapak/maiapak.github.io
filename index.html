@@ -396,7 +396,7 @@
   <div class="footer">
     <div class="footer-inner">
       <div class="footer-left">
-        <div class="loc">Los Angeles, CA</div>
+        <div class="loc">Stanford, CA, USA</div>
         <div class="time" id="localTime">--:--</div>
       </div>
 
@@ -419,7 +419,7 @@
   <script>
     function updateTime() {
       const el = document.getElementById('localTime');
-      const now = new Date();
+      const now = new Date(new Date().toLocaleString('en-US', { timeZone: 'America/Los_Angeles' })); // Stanford time
       let h = now.getHours();
       const m = now.getMinutes().toString().padStart(2, '0');
       const s = now.getSeconds().toString().padStart(2, '0');
